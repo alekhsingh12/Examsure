@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 105" width="100%" height="100%">
+  <defs>
+    <!-- Shadow filter for premium look -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.15" />
+    </filter>
+  </defs>
+  
+  <!-- Icon Group (Same as favicon) -->
+  <g transform="translate(5, 0)">
+    <!-- Base Page Path with Folded Top-Right Corner -->
+    <path 
+      d="M 26 15 
+         L 57 15 
+         L 75 33 
+         L 75 91 
+         A 6 6 0 0 1 69 97 
+         L 26 97 
+         A 6 6 0 0 1 20 91 
+         L 20 21 
+         A 6 6 0 0 1 26 15 Z" 
+      fill="#ffffff" 
+      stroke="#0f2e59" 
+      stroke-width="7" 
+      stroke-linejoin="round"
+      filter="url(#shadow)"
+    />
+    
+    <!-- Folded Corner Flap -->
+    <path 
+      d="M 57 15 
+         L 57 33 
+         L 75 33 Z" 
+      fill="#ffffff" 
+      stroke="#0f2e59" 
+      stroke-width="7" 
+      stroke-linejoin="round"
+    />
+
+    <!-- Text lines inside the document -->
+    <line x1="32" y1="43" x2="52" y2="43" stroke="#0f2e59" stroke-width="6" stroke-linecap="round" />
+    <line x1="32" y1="56" x2="63" y2="56" stroke="#0f2e59" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Green Checkmark (with White Outline Behind it for clean separation) -->
+    <!-- White Outline Layer -->
+    <path 
+      d="M 28 64 
+         L 45 81 
+         L 101 25" 
+      fill="none" 
+      stroke="#ffffff" 
+      stroke-width="18" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+    />
+    
+    <!-- Green Checkmark Layer -->
+    <path 
+      d="M 28 64 
+         L 45 81 
+         L 101 25" 
+      fill="none" 
+      stroke="#1d8f51" 
+      stroke-width="12" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+      filter="url(#shadow)"
+    />
+  </g>
+
+  <!-- Examsure Text Group -->
+  <!-- We use standard web safe system fonts with Inter and sans-serif fallback -->
+  <text 
+    x="118" 
+    y="67" 
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
+    font-weight="800" 
+    font-size="52" 
+    letter-spacing="-1.5px" 
+    fill="#0f2e59"
+  >Exam<tspan fill="#1d8f51" font-weight="700">sure</tspan></text>
+</svg>
