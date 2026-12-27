@@ -1,0 +1,1 @@
+A platform to give time bound exams along with a dedicated result analysis tool powered by AI. It converts pdf questions or pdf theory into mcqs and helps in evaluating yourself in a time bound manner.
