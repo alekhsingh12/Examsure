@@ -492,7 +492,7 @@
         ? '<div class="ps-wrong">Your answer: ' + escapeHtml(item.selectedAnswer) + "</div>"
         : "";
       var explainHtml = item.explanation
-        ? '<div class="ps-note"><strong>Note:</strong> ' + escapeHtml(window.cleanMathText ? window.cleanMathText(item.explanation) : item.explanation) + "</div>"
+        ? '<div class="ps-note"><strong>Note:</strong> <div style="margin-top:3px">' + (window.formatMathHtml ? window.formatMathHtml(item.explanation) : escapeHtml(window.cleanMathText ? window.cleanMathText(item.explanation) : item.explanation)) + "</div></div>"
         : "";
 
       return (
@@ -967,7 +967,7 @@
           ? '<div class="ps-wrong">Your answer: ' + escapeHtml(item.selectedAnswer) + "</div>"
           : "";
         var explainHtml = item.explanation
-          ? '<div class="ps-note"><strong>Explanation:</strong> ' + escapeHtml(window.cleanMathText ? window.cleanMathText(item.explanation) : item.explanation) + "</div>"
+          ? '<div class="ps-note"><strong>Explanation:</strong> <div style="margin-top:3px">' + (window.formatMathHtml ? window.formatMathHtml(item.explanation) : escapeHtml(window.cleanMathText ? window.cleanMathText(item.explanation) : item.explanation)) + "</div></div>"
           : "";
         var myNoteHtml = item.note
           ? '<div class="ps-mynote"><strong>My Note:</strong> ' + escapeHtml(item.note) + "</div>"
