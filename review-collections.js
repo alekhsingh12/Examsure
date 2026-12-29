@@ -495,9 +495,14 @@
     var heading = Array.from(document.querySelectorAll("h3")).find(function (el) {
       return normalize(el.textContent).toLowerCase() === "detailed question review & timings";
     });
-    if (!heading || !heading.nextElementSibling) return;
+    var questionList = heading
+      ? (heading.parentElement && heading.parentElement.nextElementSibling && heading.parentElement.nextElementSibling.classList.contains("divide-y")
+          ? heading.parentElement.nextElementSibling
+          : heading.nextElementSibling)
+      : null;
+    if (!questionList) return;
 
-    if (highlightQuestion(pendingReview.questionText, pendingReview.questionIndex, heading.nextElementSibling)) {
+    if (highlightQuestion(pendingReview.questionText, pendingReview.questionIndex, questionList)) {
       pendingReview = null;
     }
   }
